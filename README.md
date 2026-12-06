@@ -58,7 +58,7 @@ Throughout this course, I used Generative AI tools, particularly ChatGPT, as a l
 
 ## Link to the Project Notebooks
 
-[View All Project Notebooks on Google Drive](YOUR_PUBLIC_GOOGLE_DRIVE_LINK)
+[View All Project Notebooks on Google Drive](https://drive.google.com/drive/folders/1aP4SB9BgeMCgpc9e0TzfYoDIXTT8-zfS?usp=sharing)
 
 ## Conclusion
 
